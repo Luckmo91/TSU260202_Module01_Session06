@@ -1,0 +1,61 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.navbar {
+    background-color: black;
+    color: aliceblue;
+    position: relative;
+    height: 50px;
+}
+.logo {
+    position: absolute;
+    bottom: 10px;
+    font-size: 25px;
+}
+.home {
+    position: absolute;
+    right: 50px;
+    bottom: 15px;
+    display: flex;
+    gap: 15px;
+    
+}
+.home a{
+    text-decoration: none;
+    color: white;
+}
+.noidung1{
+    background-color: antiquewhite;
+    padding: 10px 20px;
+}
+.noidung1 img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+}
+.noidung1 span {
+    position: relative;
+    bottom: 35px;
+}
+.duan {
+    text-align: center;
+    padding: 10px 10px;
+}
+.duan1 {
+    display: inline-block;
+    background-color: black;
+    color: whitesmoke;
+    padding: 10px 50px;
+    width: 24%;
+    border-radius: 5px;
+}
+.footer {
+    background-color: antiquewhite;
+    text-align: center;
+}
+.footer a{
+    text-decoration: none;
+    color: black;
+}
